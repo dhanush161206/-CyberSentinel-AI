@@ -1,0 +1,17 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.streamlit/secrets.toml
+
+# Unused trained models
+models/*.pkl
+models/*.pth
+
+# Temporary files
+.DS_Store
+*.log
